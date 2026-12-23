@@ -16,7 +16,8 @@ After that, Sevia looks here once a day for a new version. Your diary stays on y
 
 - Numbers from AI are estimates, and warnings can miss something. For an allergy, always read the label.
 - Sevia is not medical advice.
-- AI help needs your own Anthropic key for now. Everything else works without it.
+- AI help needs an invite code. Enter it in Settings, under AI help. Everything else works without it.
+- With AI help on, what you type or photograph for an answer goes through Sevia's service to Anthropic. The service keeps no text and no photos.
 - Food data: USDA FoodData Central, and Open Food Facts under the Open Database License.
 
 Questions: seviaapp.ai@gmail.com
