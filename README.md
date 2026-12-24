@@ -16,8 +16,10 @@ After that, Sevia looks here once a day for a new version. Your diary stays on y
 
 - Numbers from AI are estimates, and warnings can miss something. For an allergy, always read the label.
 - Sevia is not medical advice.
-- AI help needs an invite code. Enter it in Settings, under AI help. Everything else works without it.
-- With AI help on, what you type or photograph for an answer goes through Sevia's service to Anthropic. The service keeps no text and no photos.
+- AI help needs an invite code. The first screen asks for it, and you can add it later in Settings, under AI help. Everything else works without it.
+- With AI help on, what you type or photograph for an answer goes through Sevia's service to Anthropic. The service keeps no photos, and it keeps text only if you agree to be recorded or send something yourself.
+- Sevia asks once whether it may record how you use it, to improve the app. You can say no, or turn it off later in Settings, which deletes what was recorded. Recordings are kept for 90 days.
+- A log of what you did in the app and of errors stays on your phone. It is sent only when you tap Send logs.
 - Food data: USDA FoodData Central, and Open Food Facts under the Open Database License.
 
 Questions: seviaapp.ai@gmail.com
